@@ -8,7 +8,7 @@
   background: var(--ds-semantic-opening-surface);
   color: var(--ds-semantic-surface-default);
   font-family: Syne, Montserrat, sans-serif;
-  animation: portfolio-opening-exit 1.8s var(--ds-semantic-motion-reference-out) 5.4s both;
+  animation: portfolio-opening-exit 350ms linear 4.65s both;
 }
 html:has(.portfolio-opening) { overflow: hidden; }
 .portfolio-opening-lockup { display: grid; justify-items: center; gap: 1.5rem; text-align: center; }

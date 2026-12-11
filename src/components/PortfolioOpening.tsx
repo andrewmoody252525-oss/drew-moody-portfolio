@@ -16,7 +16,8 @@ export default function PortfolioOpening({ onFinish }: { onFinish: (restoreFocus
 
   useEffect(() => {
     const preference = matchMedia(reducedMotion);
-    const timer = window.setTimeout(finish, 7400);
+    // Fallback if the overlay's animationend event does not fire.
+    const timer = window.setTimeout(finish, 5150);
     const handleMotion = () => { if (preference.matches) finish(); };
     preference.addEventListener("change", handleMotion);
     handleMotion();
@@ -34,7 +35,9 @@ export default function PortfolioOpening({ onFinish }: { onFinish: (restoreFocus
   }
 
   return <section className="portfolio-opening" ref={opening} aria-label="Portfolio introduction"
-    onAnimationEnd={event => { if (event.target === event.currentTarget) finish(); }}
+    onAnimationEnd={event => {
+      if (event.target === event.currentTarget && event.animationName === "portfolio-opening-exit") finish();
+    }}
     onKeyDown={event => { if (event.key === "Escape") finish(); }}>
     <div className="portfolio-opening-lockup">
       <div className="portfolio-opening-name-frame"><p className="portfolio-opening-name">Drew Moody</p></div>
