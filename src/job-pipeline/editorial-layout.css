@@ -522,7 +522,7 @@ html:has(.jp-library-panel:modal) { overflow: hidden; }
   display: block;
   color: color-mix(in srgb, var(--jp-text-secondary) 93%, var(--jp-page-surface));
   font-family: Poppins, sans-serif;
-  font-weight: 800;
+  font-weight: 600;
 }
 .jp-numbered-findings .jp-editorial-quote { margin-bottom: 0; }
 
