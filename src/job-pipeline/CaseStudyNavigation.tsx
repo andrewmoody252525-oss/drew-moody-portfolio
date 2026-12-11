@@ -182,7 +182,6 @@ export function CaseStudyNavigation({ mode, active, selectMode, setActive }: Ret
     <aside className="jp-sidebar" aria-label="Case study controls">
       <div className="jp-sidebar-tools">{back}{modes()}</div>
       <nav className="jp-sidebar-desktop" aria-label="Case study sections"><ul ref={desktopIndex}>{sectionLinks()}</ul></nav>
-      {copy}
     </aside>
     <SectionProgressNavigation items={items} active={active} onSelect={jumpToSection}>
       {close => <div className="jp-mobile-progress-tools">{modes(close)}{back}{copy}</div>}

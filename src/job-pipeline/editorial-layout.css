@@ -56,7 +56,7 @@ html:has(.jp-layout) { overflow-anchor: none; }
   max-height: calc(100dvh - var(--jp-header-height) - 40px);
   overflow: auto;
   padding: 4px 5px 4px 4px;
-  font-size: .8125rem;
+  font-size: 1rem;
 }
 .jp-sidebar-tools { display: grid; justify-items: start; gap: 12px; }
 .jp-back { color: var(--jp-text-secondary); }
