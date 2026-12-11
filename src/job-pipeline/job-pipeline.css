@@ -1,0 +1,265 @@
+@font-face {
+  font-family: "Job Pipeline Crimson Pro";
+  src: url("/fonts/job-pipeline/crimson-pro.woff2") format("woff2");
+  font-weight: 300 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Job Pipeline DM Sans";
+  src: url("/fonts/job-pipeline/dm-sans.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Job Pipeline Montserrat";
+  src: url("/fonts/job-pipeline/montserrat.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Job Pipeline Raleway";
+  src: url("/fonts/job-pipeline/raleway.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+.jp-case {
+  --jp-ink: var(--ds-semantic-job-pipeline-ink);
+  --jp-muted: var(--ds-semantic-job-pipeline-muted);
+  --jp-white: var(--ds-semantic-job-pipeline-white);
+  --jp-paper: var(--ds-semantic-job-pipeline-paper);
+  --jp-cream: var(--ds-semantic-job-pipeline-cream);
+  --jp-cool: var(--ds-semantic-job-pipeline-cool);
+  --jp-green-surface: var(--ds-semantic-job-pipeline-green-surface);
+  --jp-green: var(--ds-semantic-job-pipeline-green);
+  --jp-annotation: var(--ds-semantic-job-pipeline-annotation);
+  --jp-orange: var(--ds-semantic-job-pipeline-orange);
+  --jp-line: var(--ds-semantic-job-pipeline-line);
+  --jp-gold: var(--ds-semantic-job-pipeline-gold);
+  --jp-blue: var(--ds-semantic-job-pipeline-blue);
+  --jp-error: var(--ds-semantic-job-pipeline-error);
+  --jp-focus: var(--ds-semantic-job-pipeline-focus);
+  --jp-stroke: var(--ds-semantic-job-pipeline-stroke);
+  --jp-shadow: 0 .35em .9em var(--ds-semantic-job-pipeline-shadow-light);
+  --jp-shadow-soft: 0 .12em .24em var(--ds-semantic-job-pipeline-shadow-medium);
+  --jp-title-shadow: 0 .04em .09em var(--ds-semantic-job-pipeline-shadow-medium);
+  --jp-serif: "Job Pipeline Crimson Pro", Georgia, serif;
+  --jp-ui: "Job Pipeline DM Sans", Arial, sans-serif;
+  --jp-light-font: "Job Pipeline Raleway", "Job Pipeline Montserrat", sans-serif;
+  --jp-inset: clamp(18px, 5vw, 86px);
+  --jp-space: clamp(38px, 6.6vw, 104px);
+  --jp-display: clamp(2.75rem, 6.65vw, 6rem);
+  --jp-body: clamp(1rem, 2.36vw, 2.125rem);
+  --jp-radius: clamp(12px, 2.2vw, 32px);
+  --jp-fast: 160ms;
+  --jp-modal-time: 290ms;
+  --jp-draw: 520ms;
+  --jp-stagger: 65ms;
+  --jp-ease: cubic-bezier(.25, 1, .5, 1);
+  color: var(--jp-ink);
+  background: var(--jp-white);
+  font: 400 var(--jp-body)/1.45 "Job Pipeline Montserrat", Arial, sans-serif;
+}
+.jp-case :focus-visible { outline: 3px solid var(--jp-focus); outline-offset: 4px; }
+.jp-case h1, .jp-case h2, .jp-case h3 { letter-spacing: -.025em; }
+.jp-case h2 { font: 400 var(--jp-display)/.98 var(--jp-serif); text-align: center; text-shadow: var(--jp-title-shadow); }
+.jp-case h3 { font: 700 1.25em/1.15 var(--jp-ui); }
+.jp-case img { display: block; width: 100%; height: auto; }
+.jp-case button { color: inherit; }
+.jp-section { padding: var(--jp-space) var(--jp-inset); }
+.jp-hero {
+  padding: clamp(70px, 8vw, 115px) 20px clamp(32px, 4.4vw, 66px);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  color: var(--jp-white);
+  background: linear-gradient(108deg, var(--ds-semantic-job-pipeline-hero-gold) 9%, var(--ds-semantic-job-pipeline-hero-light) 28%, var(--ds-semantic-job-pipeline-hero-orange) 54%, var(--ds-semantic-job-pipeline-hero-brown) 83%);
+}
+.jp-hero img { width: clamp(66px, 12.1vw, 175px); border-radius: 22%; box-shadow: var(--jp-shadow-soft); margin-block-end: clamp(16px, 2.4vw, 36px); }
+.jp-case .jp-hero h1 { font: 400 clamp(3.1rem, 8.125vw, 7.3125rem)/1.05 Georgia, serif; text-shadow: 0 .04em .05em var(--ds-semantic-job-pipeline-shadow-heavy); }
+.jp-hero p { font: 500 clamp(1.1rem, 3.75vw, 3.375rem)/1.2 var(--jp-light-font); margin-top: .4em; text-shadow: 0 1px 4px var(--ds-semantic-job-pipeline-hero-text-shadow); }
+.jp-value { background: var(--jp-paper); border-block: 2px solid var(--jp-ink); text-align: center; padding: clamp(17px, 2.8vw, 42px) 16px clamp(22px, 4.2vw, 64px); }
+.jp-case .jp-value h2 { font: 600 clamp(1.35rem, 3.35vw, 3rem)/1.35 var(--jp-ui); text-shadow: none; }
+.jp-value h2 span, .jp-overview h2 span { color: var(--jp-orange); }
+.jp-value p { color: var(--jp-muted); margin-block-start: .3em; font-size: .93em; }
+.jp-mobile { position: relative; }
+.jp-phones { position: absolute; inset: 0; pointer-events: none; }
+.jp-case .jp-media { display: block; padding: 0; border: 0; width: 100%; background: transparent; transition: transform var(--jp-fast) var(--jp-ease), box-shadow var(--jp-fast) var(--jp-ease); }
+.jp-phones .jp-media { position: absolute; top: 20.1%; width: 19.55%; pointer-events: auto; border-radius: 16%; }
+.jp-phones .jp-media:nth-child(1) { top: 17.5%; left: 8.2%; width: 20.8%; }
+.jp-phones .jp-media:nth-child(2) { left: 29.82%; }
+.jp-phones .jp-media:nth-child(3) { left: 50.46%; }
+.jp-phones .jp-media:nth-child(4) { left: 70.96%; }
+.jp-phones .jp-media img { opacity: 0; border-radius: inherit; }
+.jp-phones .jp-media:is(:hover, :focus-visible) img { opacity: 1; }
+.jp-media:is(:hover, :focus-visible) { z-index: 1; }
+@media (hover: hover) {
+  .jp-comparison-grid .jp-media:hover, .jp-phones .jp-media:hover { transform: translateY(-4px) scale(1.02); box-shadow: var(--jp-shadow); }
+}
+.jp-case .jp-desktop { overflow: clip; }
+.jp-case .jp-desktop:focus-visible { outline-offset: -6px; outline-color: var(--jp-white); }
+.jp-overview { display: grid; text-align: center; justify-items: center; gap: clamp(16px, 2.4vw, 35px); background: var(--jp-paper); }
+.jp-case .jp-overview h2 { font: 300 clamp(1.75rem, 4.45vw, 4rem)/1.15 var(--jp-light-font); text-shadow: none; }
+.jp-overview p { max-width: 36em; line-height: 1.72; }
+.jp-overview p + p { max-width: 33em; }
+.jp-divider { width: min(20%, 287px); height: 3px; margin-inline: auto; background: linear-gradient(90deg, var(--jp-line), var(--jp-gold)); box-shadow: 0 2px 3px var(--ds-semantic-job-pipeline-shadow-light); }
+.jp-flow-steps { padding-block: clamp(34px, 3vw, 50px) clamp(36px, 4vw, 64px); }
+.jp-case :is(.jp-flow-steps, .jp-flow) h2 { font-weight: 600; }
+.jp-flow-steps .jp-divider:first-child { width: min(6%, 95px); margin-bottom: .55em; }
+.jp-flow-steps .jp-divider:last-child { width: min(12%, 140px); margin-top: 2.7em; }
+.jp-subtitle { font: 400 clamp(1.15rem, 3.3vw, 3rem)/1.22 var(--jp-ui); color: var(--jp-muted); text-align: center; margin: .55em auto 1.1em; }
+.jp-step-card, .jp-legend { background: var(--jp-white); border: 1px solid var(--jp-stroke); border-radius: var(--jp-radius); box-shadow: var(--jp-shadow); font-family: var(--jp-ui); }
+.jp-step-card { max-width: 780px; width: min(100%, 57vw); margin: auto; padding: clamp(15px, 2.8vw, 41px); font-size: clamp(1rem, 2.05vw, 1.85rem); }
+.jp-step-card ol { list-style: none; margin: .6em 0 0; padding: 0; display: grid; gap: .3em; }
+.jp-step-card button { text-align: left; display: flex; width: 100%; min-height: 44px; padding: .55em .3em; gap: .65em; align-items: flex-start; border-radius: .4em; line-height: 1.28; transition: background var(--jp-fast) var(--jp-ease); }
+.jp-step-card button:hover, .jp-step-card button[aria-pressed="true"] { background: var(--jp-cream); }
+.jp-step-card button > span:first-child, .jp-node small { display: grid; place-items: center; flex: 0 0 auto; width: 1.65em; height: 1.65em; font-size: .74em; line-height: 1; border-radius: 50%; background: var(--jp-orange); color: var(--jp-white); font-weight: 700; }
+.jp-flow { background: var(--jp-cool); padding-inline: clamp(12px, 6.8vw, 98px); }
+.jp-legend { max-width: 1240px; margin: .85em auto 1.25em; padding: 1.2em; }
+.jp-legend ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1em .65em; margin-top: 1.05em; }
+.jp-legend li { list-style: none; display: flex; align-items: center; gap: .65em; line-height: 1.15; color: var(--jp-muted); }
+.jp-legend i { display: block; width: 2.6em; height: 1.7em; flex: none; border-radius: .25em; border: 2px solid var(--jp-line); }
+.jp-legend i[data-kind="decision"] { width: 1.65em; transform: rotate(45deg) scale(.75); border-radius: 0; border-color: var(--jp-gold); }
+.jp-legend i[data-kind="terminal"] { width: 1.7em; border: 0; background: var(--jp-ink); border-radius: 50%; }
+.jp-legend i[data-kind="action"] { border: 0; background: var(--jp-blue); border-radius: 2em; }
+.jp-diagram-toolbar, .jp-gallery-controls, .jp-design-controls { display: flex; align-items: center; justify-content: center; gap: .6rem; flex-wrap: wrap; font: 600 clamp(.85rem, 1.25vw, 1.05rem)/1.3 var(--jp-ui); }
+.jp-diagram-toolbar { margin-top: 16px; }
+.jp-diagram-toolbar input { width: min(42vw, 220px); accent-color: var(--jp-orange); }
+.jp-diagram-toolbar output { min-width: 4ch; font-variant-numeric: tabular-nums; }
+.jp-control { border: 1px solid var(--jp-muted); border-radius: 7px; background: var(--jp-white); padding: .5em .85em; min-height: 44px; font: 600 clamp(.85rem, 1.25vw, 1.05rem)/1.3 var(--jp-ui); transition: background var(--jp-fast) var(--jp-ease); }
+.jp-control:hover:not(:disabled) { background: var(--jp-cream); }
+.jp-control:disabled { opacity: .5; cursor: default; }
+.jp-inspector { margin: .75rem auto; padding: .6rem .8rem; max-width: 44rem; background: var(--jp-white); border-radius: .6rem; font: 400 clamp(.9rem, 1.5vw, 1.16rem)/1.45 var(--jp-ui); }
+.jp-inspector h3, .jp-inspector p + p { margin-top: .25rem; }
+.jp-diagram-scroll { overflow: auto; overscroll-behavior-inline: contain; margin-inline: auto; max-width: 1320px; border-radius: 4px; }
+.jp-diagram { width: calc(max(550px, 100%) * var(--jp-zoom)); margin-inline: auto; position: relative; aspect-ratio: 550 / 955; container-type: inline-size; }
+.jp-diagram svg { display: block; position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.jp-diagram svg path { fill: none; stroke: var(--ds-semantic-job-pipeline-connector); stroke-width: 2.5; }
+.jp-diagram svg path[data-branch="no"] { stroke: var(--jp-error); }
+.jp-diagram svg path[data-branch="return"] { stroke-dasharray: .018 .018; }
+.jp-diagram svg path[data-selected="true"] { stroke: var(--jp-focus); stroke-width: 4; }
+.jp-diagram svg text { fill: var(--jp-ink); font: 700 16px var(--jp-ui); }
+.jp-diagram[data-in-view="true"] svg path[pathLength]:not([data-branch="return"]) { animation: jp-trace var(--jp-draw) var(--jp-ease) calc(var(--jp-edge-order) * var(--jp-stagger)) both; }
+@keyframes jp-trace { from { stroke-dasharray: 1; stroke-dashoffset: 1; } to { stroke-dasharray: 1; stroke-dashoffset: 0; } }
+.jp-node {
+  display: grid;
+  place-items: center;
+  padding: 0 .35em;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  isolation: isolate;
+  box-shadow: var(--jp-shadow-soft);
+  border: 2px solid var(--jp-line);
+  border-radius: .5em;
+  background: var(--jp-white);
+  font: 700 clamp(calc(.8rem * min(1, var(--jp-zoom))), 2.65cqw, 2.1rem)/1.12 var(--jp-ui);
+  transition: box-shadow var(--jp-fast) var(--jp-ease);
+}
+.jp-node small { position: absolute; top: .22em; left: .26em; }
+.jp-node[data-kind="terminal"], .jp-node[data-kind="action"] { border: 0; border-radius: 2em; font-size: clamp(calc(.73rem * min(1, var(--jp-zoom))), 2.15cqw, 1.6rem); }
+.jp-case .jp-node[data-kind="terminal"] { background: var(--jp-ink); color: var(--jp-white); }
+.jp-node[data-kind="action"] { background: var(--jp-blue); }
+.jp-node[data-kind="action"] small { left: .6em; top: 50%; transform: translateY(-50%); }
+.jp-node[data-kind="action"]:has(small) { padding-left: 1.7em; }
+.jp-case .jp-node[data-kind="error"] { color: var(--jp-error); }
+.jp-node[data-kind="decision"] { background: transparent; border: 0; box-shadow: none; padding: 0 1.25em; font-size: clamp(calc(.72rem * min(1, var(--jp-zoom))), 2.1cqw, 1.7rem); filter: drop-shadow(0 2px 1px var(--ds-semantic-job-pipeline-shadow-medium)); }
+.jp-node[data-kind="decision"]::before, .jp-node[data-kind="decision"]::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--jp-gold); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.jp-node[data-kind="decision"]::after { inset: 3px; background: var(--jp-white); }
+.jp-node:hover, .jp-node[aria-pressed="true"] { box-shadow: 0 0 0 3px var(--jp-focus), var(--jp-shadow-soft); }
+.jp-node[aria-pressed="true"] { text-decoration: underline; text-underline-offset: .14em; }
+.jp-flow .jp-divider:last-child { margin-top: .9em; }
+.jp-comparison { background: var(--jp-cream); text-align: center; }
+.jp-case .jp-comparison h2 { font-size: clamp(3rem, 8.9vw, 8rem); }
+.jp-comparison .jp-divider { margin: .38em auto .7em; }
+.jp-comparison-grid, .jp-modal-comparison { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: clamp(8px, 1.6vw, 24px); }
+.jp-comparison-grid { margin: 0 auto .8em; max-width: 1266px; }
+.jp-comparison-grid figcaption { font: 400 clamp(1.2rem, 4.44vw, 4rem)/1 var(--jp-serif); padding-bottom: .18em; }
+.jp-comparison-grid .jp-media { border-radius: 10% / 5%; overflow: hidden; box-shadow: var(--jp-shadow-soft); }
+.jp-design h2 { margin-bottom: .32em; }
+.jp-design-figure { position: relative; max-width: 1300px; margin-inline: auto; }
+.jp-design-figure .jp-design-image { overflow: hidden; border-radius: var(--jp-radius); box-shadow: var(--jp-shadow-soft); }
+.jp-design-image:focus-visible { z-index: auto; }
+.jp-design-copy { max-width: 1300px; margin: .7em auto 0; }
+.jp-design-copy p { line-height: 1.4; }
+.jp-design-copy p + p, .jp-design-copy ul { margin-top: .75em; font-size: .9em; }
+.jp-design-copy ul { list-style: disc; padding-inline-start: 1.4em; }
+.jp-design-copy li + li { margin-top: .3em; }
+.jp-design-controls { margin-top: 1rem; }
+.jp-annotation { max-width: 64rem; margin-inline: auto; font: 400 clamp(.9rem, 1.5vw, 1.16rem)/1.4 var(--jp-ui); }
+.jp-annotation p { margin-block-start: .6rem; border-inline-start: 4px solid var(--jp-green); background: var(--jp-white); border-radius: .3em; padding: .5em .75em; }
+.jp-hotspot { position: absolute; z-index: 2; min-height: 24px; min-width: 24px; border: clamp(2px, .7vw, 11px) solid var(--jp-annotation); border-radius: min(2.15vw, 31px); transition: background var(--jp-fast) var(--jp-ease); }
+.jp-iteration-one .jp-hotspot { border-width: clamp(1px, .28vw, 4px); border-radius: min(.55vw, 8px); }
+.jp-hotspot[data-wireframe="true"] { border: 2px dashed transparent; }
+.jp-hotspot:is(:focus-visible, [aria-pressed="true"]),
+.jp-design:not(.jp-iteration-two) .jp-hotspot:hover {
+  background: var(--ds-semantic-job-pipeline-annotation-hover);
+  border-color: var(--jp-green);
+}
+.jp-iteration-two .jp-hotspot { border-width: 2px; }
+.jp-iteration-one { background: var(--jp-cream); }
+.jp-iteration-two { background: var(--jp-cool); }
+.jp-friction { color: var(--jp-error); }
+.jp-solution, .jp-case .jp-results h2 { color: var(--jp-green); }
+.jp-results { background: var(--jp-green-surface); border-top: 2px solid var(--jp-white); padding-block: clamp(20px, 3vw, 46px) clamp(30px, 5vw, 72px); }
+.jp-results-copy { max-width: 982px; margin: .6em auto 0; }
+.jp-results-copy p { line-height: 1.37; }
+.jp-results li { list-style: none; display: flex; align-items: flex-start; gap: .6em; margin-top: .6em; font-size: .88em; }
+.jp-results li > span { display: grid; place-items: center; border-radius: 50%; width: 2.3em; height: 2.3em; flex: none; background: var(--jp-green); color: var(--jp-white); }
+.jp-lightbox { margin: auto; inset: 0; width: min(1380px, calc(100% - 24px)); max-width: none; max-height: calc(100dvh - 24px); overflow: auto; border: none; border-radius: 13px; background: var(--jp-white); color: var(--jp-ink); font: 400 1rem/1.4 var(--jp-ui); }
+.jp-lightbox[open] { animation: jp-modal var(--jp-modal-time) var(--jp-ease) both; }
+.jp-lightbox::backdrop { background: var(--ds-semantic-job-pipeline-dialog-backdrop); }
+@keyframes jp-modal { from { opacity: 0; transform: translateY(10px) scale(.985); } to { opacity: 1; transform: none; } }
+html:has(.jp-lightbox[open]) { overflow: hidden; }
+.jp-lightbox-panel { padding: clamp(12px, 2vw, 24px); display: grid; gap: 1rem; }
+.jp-lightbox-toolbar { display: flex; gap: .5rem; align-items: center; justify-content: space-between; }
+.jp-case .jp-lightbox-toolbar h2 { text-align: left; font: 600 clamp(1.3rem, 3vw, 2.2rem)/1 var(--jp-serif); text-shadow: none; }
+.jp-case .jp-lightbox-image img { width: auto; max-width: 100%; max-height: calc(100dvh - 170px); margin: auto; object-fit: contain; }
+.jp-modal-comparison button { text-align: center; padding: .55em; border-radius: 6px; background: var(--jp-paper); }
+.jp-modal-comparison button:hover { background: var(--jp-cream); }
+.jp-case .jp-modal-comparison img { width: auto; max-width: 100%; max-height: calc(100dvh - 200px); margin: .5rem auto 0; }
+@media (max-width: 700px) {
+  .jp-mobile { background: radial-gradient(ellipse at 25% 35%, var(--ds-semantic-job-pipeline-hero-gold), var(--ds-semantic-job-pipeline-hero-brown)); padding: 24px var(--jp-inset); }
+  .jp-mobile > img { display: none; }
+  .jp-phones { position: static; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; pointer-events: auto; }
+  .jp-phones .jp-media:nth-child(n) { position: static; width: 100%; }
+  .jp-phones .jp-media img { opacity: 1; }
+  .jp-step-card { width: min(100%, 450px); }
+  .jp-hero {
+    padding-top: 90px;
+    background-image: linear-gradient(0deg, color-mix(in srgb, var(--ds-semantic-job-pipeline-hero-text-shadow) 58%, transparent), transparent 64%), linear-gradient(108deg, var(--ds-semantic-job-pipeline-hero-gold), var(--ds-semantic-job-pipeline-hero-brown));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jp-case *, .jp-case *::before, .jp-case *::after { animation: none !important; transition: none !important; }
+  .jp-case .jp-media:hover { transform: none; }
+}
+
+.jp-lightbox-image { touch-action: pan-y pinch-zoom; }
+
+.jp-lightbox-image[data-actual-size="true"] { overflow: auto; max-height: calc(100dvh - 170px); touch-action: pan-x pan-y pinch-zoom; }
+.jp-case .jp-lightbox-image[data-actual-size="true"] img { max-width: none; max-height: none; }
+
+
+/* Phase 01 editorial sections use the existing case study surfaces and type. */
+.jp-case .case-study-placeholder { color: var(--ds-semantic-job-pipeline-placeholder); user-select: text; }
+.jp-editorial { background: var(--jp-paper); }
+.jp-editorial-body, .jp-progression-copy { max-width: 982px; margin: .75em auto 0; }
+.jp-editorial-body > * + *, .jp-editorial-grid article > * + * { margin-top: .65em; }
+.jp-case .jp-copy-list { display: block; list-style: disc; padding-inline-start: 1.45em; }
+.jp-case .jp-copy-list li { display: list-item; list-style: inherit; margin-top: .35em; }
+.jp-results-copy > h3:not(:first-child) { margin-top: 1em; }
+.jp-editorial-grid, .jp-metadata {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1em;
+}
+.jp-metadata { width: min(100%, 982px); text-align: start; }
+.jp-metadata dt { font-weight: 700; }
+.jp-metadata dd { margin: 0; }
+.jp-experience-figure .jp-media { width: min(100%, 12rem); }
+.jp-experience-figure[data-wide="true"] .jp-media { width: 100%; }
+.jp-brand-mark img { width: min(100%, 6rem); border-radius: 22%; }
+.jp-related { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1em; list-style: none; padding: 0; }
+.jp-related .project-card { font-family: var(--jp-ui); font-size: 1rem; }

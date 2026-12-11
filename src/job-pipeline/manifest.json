@@ -1,0 +1,328 @@
+{
+  "figmaFile": "0butEvgeZ9JEePOevFYLVP",
+  "frame": "14105:2",
+  "components": [
+    {
+      "nodeId": "14081:917",
+      "originalLayer": "Group 264",
+      "parentNode": "14105:2",
+      "component": "Brand hero",
+      "section": "Hero",
+      "assets": [],
+      "method": "HTML and CSS gradient",
+      "interaction": "None",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14065:4",
+      "originalLayer": "image 13",
+      "parentNode": "14081:917",
+      "component": "Briefcase mark",
+      "section": "Hero",
+      "assets": [
+        "public/images/job-pipeline/logo.webp"
+      ],
+      "method": "Cropped original raster",
+      "interaction": "None",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14081:924",
+      "originalLayer": "Group 268",
+      "parentNode": "14105:2",
+      "component": "Product value proposition",
+      "section": "Product value",
+      "assets": [],
+      "method": "Selectable HTML text; copy verified from master image",
+      "interaction": "None",
+      "mappingConfidence": "layer verified; subcomponents reconstructed",
+      "unresolved": "Intro copy is part of a bitmap in Figma"
+    },
+    {
+      "nodeId": "14065:3",
+      "originalLayer": "Mobile Mock Up_Refined 2",
+      "parentNode": "14087:11",
+      "component": "Mobile showcase",
+      "section": "Mobile showcase",
+      "assets": [
+        "public/images/job-pipeline/mobile.webp",
+        "public/images/job-pipeline/capture.webp",
+        "public/images/job-pipeline/jobs.webp",
+        "public/images/job-pipeline/expanded.webp",
+        "public/images/job-pipeline/detail.webp"
+      ],
+      "method": "Original composite and four source crops",
+      "interaction": "Single-image gallery with keyboard and touch navigation",
+      "mappingConfidence": "layer verified; subcomponents reconstructed",
+      "unresolved": "No individual device layers in the linked frame"
+    },
+    {
+      "nodeId": "14065:16",
+      "originalLayer": "Group 63",
+      "parentNode": "14105:2",
+      "component": "Product overview",
+      "section": "Overview",
+      "assets": [],
+      "method": "HTML text",
+      "interaction": "None",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14071:13",
+      "originalLayer": "Job Pipeline_Mockup_Desktoppng 3",
+      "parentNode": "14105:2",
+      "component": "Laptop photograph",
+      "section": "Desktop showcase",
+      "assets": [
+        "public/images/job-pipeline/desktop.webp"
+      ],
+      "method": "Original raster",
+      "interaction": "Image lightbox",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14071:756",
+      "originalLayer": "Container 1",
+      "parentNode": "14081:911",
+      "component": "Flow steps",
+      "section": "User Flow Steps",
+      "assets": [],
+      "method": "Semantic ordered list from embedded design text",
+      "interaction": "Inspect the corresponding flow node",
+      "mappingConfidence": "layer verified; subcomponents reconstructed",
+      "unresolved": "Individual flow steps are part of a source bitmap"
+    },
+    {
+      "nodeId": "14081:906",
+      "originalLayer": "Group 260",
+      "parentNode": "14105:2",
+      "component": "Workflow diagram",
+      "section": "User Flow Diagram",
+      "assets": [],
+      "method": "SVG paths and HTML nodes",
+      "interaction": "Selection, branch highlight, zoom and pan",
+      "mappingConfidence": "layer verified; subcomponents reconstructed",
+      "unresolved": "Diagram is partly flattened; the transition between columns is implied by the steps and reported in the inspector"
+    },
+    {
+      "nodeId": "14074:1168",
+      "originalLayer": "Container2 1",
+      "parentNode": "14078:820",
+      "component": "Workflow legend",
+      "section": "User Flow Diagram",
+      "assets": [],
+      "method": "HTML and CSS shapes",
+      "interaction": "None",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14074:1174",
+      "originalLayer": "Icon 1",
+      "parentNode": "14074:1173",
+      "component": "Landing and jobs column",
+      "section": "User Flow Diagram",
+      "assets": [],
+      "method": "HTML and SVG",
+      "interaction": "Inspect nodes and highlight connected paths",
+      "mappingConfidence": "layer verified; subcomponents reconstructed",
+      "unresolved": "Individual labels and nodes are part of a source bitmap"
+    },
+    {
+      "nodeId": "14074:1183",
+      "originalLayer": "Group 76",
+      "parentNode": "14074:1169",
+      "component": "Notes editing and validation branches",
+      "section": "User Flow Diagram",
+      "assets": [],
+      "method": "HTML and SVG",
+      "interaction": "Inspect nodes and highlight branches",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14081:905",
+      "originalLayer": "Group 259",
+      "parentNode": "14105:2",
+      "component": "Submission comparison",
+      "section": "Submission Page",
+      "assets": [],
+      "method": "Responsive layout",
+      "interaction": "Comparison lightbox",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14079:850",
+      "originalLayer": "Group 215 1",
+      "parentNode": "14081:905",
+      "component": "Mobile wireframe",
+      "section": "Submission Page",
+      "assets": [
+        "public/images/job-pipeline/comparison-wireframe.webp"
+      ],
+      "method": "Original raster",
+      "interaction": "Inspect and compare",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14079:852",
+      "originalLayer": "Group 213 1",
+      "parentNode": "14081:905",
+      "component": "Mobile first iteration",
+      "section": "Submission Page",
+      "assets": [
+        "public/images/job-pipeline/comparison-one.webp"
+      ],
+      "method": "Original raster",
+      "interaction": "Inspect and compare",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14079:854",
+      "originalLayer": "Group 249 1",
+      "parentNode": "14081:905",
+      "component": "Mobile second iteration",
+      "section": "Submission Page",
+      "assets": [
+        "public/images/job-pipeline/comparison-two.webp"
+      ],
+      "method": "Original raster",
+      "interaction": "Inspect and compare",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14078:669",
+      "originalLayer": "image 32",
+      "parentNode": "14079:833",
+      "component": "Desktop wireframe",
+      "section": "Wireframe",
+      "assets": [
+        "public/images/job-pipeline/wireframe.webp"
+      ],
+      "method": "Original raster",
+      "interaction": "Enlarge and inspect method-card regions",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14078:670",
+      "originalLayer": "02 Upload Page_ 2",
+      "parentNode": "14078:827",
+      "component": "First desktop iteration",
+      "section": "Iteration 1",
+      "assets": [
+        "public/images/job-pipeline/iteration-one.webp"
+      ],
+      "method": "Figma viewport crop",
+      "interaction": "Enlarge and inspect overlays",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14080:888",
+      "originalLayer": "Rectangle 69",
+      "parentNode": "14080:891",
+      "component": "Manual Entry icon annotation",
+      "section": "Iteration 1",
+      "assets": [],
+      "method": "Responsive HTML hotspot",
+      "interaction": "Toggle and inspect",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14080:890",
+      "originalLayer": "Rectangle 70",
+      "parentNode": "14080:891",
+      "component": "Manual Entry copy annotation",
+      "section": "Iteration 1",
+      "assets": [],
+      "method": "Responsive HTML hotspot",
+      "interaction": "Toggle and inspect",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14078:668",
+      "originalLayer": "01 Landing Page 8",
+      "parentNode": "14078:824",
+      "component": "Second desktop iteration",
+      "section": "Iteration 2",
+      "assets": [
+        "public/images/job-pipeline/iteration-two.webp"
+      ],
+      "method": "Figma viewport crop",
+      "interaction": "Enlarge and inspect overlays",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14080:885",
+      "originalLayer": "Rectangle 69",
+      "parentNode": "14080:887",
+      "component": "Primary input annotation",
+      "section": "Iteration 2",
+      "assets": [],
+      "method": "Responsive HTML hotspot",
+      "interaction": "Toggle and inspect",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14080:886",
+      "originalLayer": "Rectangle 70",
+      "parentNode": "14080:887",
+      "component": "Capture method grid annotation",
+      "section": "Iteration 2",
+      "assets": [],
+      "method": "Responsive HTML hotspot",
+      "interaction": "Toggle and inspect",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14082:925",
+      "originalLayer": "Group 269",
+      "parentNode": "14105:2",
+      "component": "Research outcomes",
+      "section": "User Results",
+      "assets": [],
+      "method": "HTML text with CSS layout and scroll reveal",
+      "interaction": "None",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14079:874",
+      "originalLayer": "correct-green-circle-20544_1024 1",
+      "parentNode": "14082:925",
+      "component": "Reduced hesitation checkmark",
+      "section": "User Results",
+      "assets": [],
+      "method": "HTML checkmark and CSS circle",
+      "interaction": "None",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    },
+    {
+      "nodeId": "14082:926",
+      "originalLayer": "correct-green-circle-20544_1024 2",
+      "parentNode": "14082:925",
+      "component": "Stronger understanding checkmark",
+      "section": "User Results",
+      "assets": [],
+      "method": "HTML checkmark and CSS circle",
+      "interaction": "None",
+      "mappingConfidence": "layer verified",
+      "unresolved": null
+    }
+  ]
+}

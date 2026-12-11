@@ -1,0 +1,97 @@
+/* Drew Moody | Useful Context. Scoped to this component. */
+.dm-context {
+  --dm-burgundy: var(--ds-semantic-accent);
+  --dm-ink: var(--ds-semantic-ink);
+  --dm-bg: var(--ds-semantic-surface-editorial);
+  --dm-border: var(--ds-semantic-border-editorial);
+  --dm-ease: var(--ds-semantic-motion-reference-out);
+  width: min(100%, 1680px);
+  margin-inline: auto;
+  padding: clamp(56px, 7vw, 120px) clamp(24px, 4.5vw, 80px);
+  display: grid;
+  grid-template-columns: minmax(0, .58fr) minmax(0, 1fr);
+  gap: clamp(28px, 3.3vw, 60px);
+  align-items: center;
+  color: var(--dm-ink);
+  background: var(--dm-bg);
+  font-family: Montserrat, Arial, sans-serif;
+}
+.dm-context, .dm-context *, .dm-context *::before, .dm-context *::after { box-sizing: border-box; }
+.dm-context__intro { min-width: 0; }
+.dm-context__eyebrow {
+  display: flex; align-items: center; gap: 16px;
+  margin: 0 0 clamp(24px, 3vw, 45px);
+  color: var(--dm-burgundy); font-weight: 700;
+  font-size: clamp(12px, 1.2vw, 18px); letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.dm-context__eyebrow::before { content: ""; width: clamp(32px, 4vw, 65px); height: 3px; background: currentColor; flex: none; }
+.dm-context h2 {
+  font-family: Poppins, Arial, sans-serif;
+  font-size: clamp(38px, 5.25vw, 88px);
+  line-height: 1.04; font-weight: 700; letter-spacing: -.055em;
+  margin: 0 0 clamp(25px, 3.1vw, 48px);
+}
+.dm-context h2 span { color: var(--dm-burgundy); }
+.dm-context__description {
+  max-width: 34ch; margin: 0;
+  font-size: clamp(16px, 1.55vw, 25px); line-height: 1.5; font-weight: 400;
+}
+.dm-context__list { display: grid; gap: clamp(12px, 1vw, 18px); padding: 0; margin: 0; list-style: none; min-width: 0; }
+.dm-context__item {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: grid; grid-template-columns: auto minmax(0, 1fr) 35%; align-items: center;
+  gap: clamp(14px, 1.5vw, 28px);
+  min-height: clamp(150px, 12.1vw, 210px);
+  padding: clamp(18px, 2.3vw, 36px) 0 clamp(18px, 2.3vw, 36px) clamp(18px, 2.2vw, 34px);
+  background: linear-gradient(110deg, var(--ds-semantic-surface-default), var(--ds-semantic-surface-inset));
+  border: 1px solid var(--dm-border); border-radius: clamp(18px, 2vw, 32px);
+}
+.dm-context__icon {
+  width: clamp(48px, 6.1vw, 100px); aspect-ratio: 1;
+  display: grid; place-items: center; border-radius: 24%;
+  background: var(--ds-semantic-surface-accent-soft); color: var(--dm-burgundy);
+}
+.dm-context__icon svg { width: 58%; height: 58%; }
+.dm-context__copy {
+  position: relative; z-index: 1; min-width: 0;
+  padding-left: clamp(13px, 1.8vw, 30px);
+  border-left: 2px solid var(--dm-burgundy);
+}
+.dm-context__copy h3 {
+  margin: 0 0 8px; font-family: Poppins, Arial, sans-serif;
+  color: var(--dm-burgundy); font-weight: 700; text-transform: uppercase;
+  letter-spacing: .08em; font-size: clamp(16px, 1.65vw, 27px); line-height: 1.2;
+}
+.dm-context__copy p { margin: 0; font-size: clamp(14px, 1.35vw, 22px); line-height: 1.45; overflow-wrap: break-word; }
+.dm-context__art {
+  position: absolute; inset: 0 0 0 auto; width: 37%;
+  clip-path: polygon(28% 0,100% 0,100% 100%,0 100%);
+  background: var(--ds-semantic-text-editorial); pointer-events: none;
+}
+.dm-context__art img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform 650ms var(--dm-ease); }
+/* Informational, not links: no fake click targets or pointer cursor. */
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .dm-context__item:hover .dm-context__art img { transform: scale(1.025); }
+}
+@media(max-width: 1100px) {
+  .dm-context { grid-template-columns: minmax(0,1fr); gap: 36px; }
+  .dm-context h2 { font-size: clamp(40px, 7vw, 68px); max-width: 18ch; }
+  .dm-context__break { display: none; }
+  .dm-context__description { max-width: 60ch; }
+  .dm-context__item { min-height: 170px; }
+  .dm-context__copy h3 { font-size: clamp(17px, 2.5vw, 24px); }
+  .dm-context__copy p { font-size: clamp(15px, 2vw, 19px); }
+}
+@media(max-width: 600px) {
+  .dm-context { padding: 48px 16px; gap: 28px; }
+  .dm-context h2 { font-size: clamp(36px, 8vw, 48px); }
+  .dm-context__item { grid-template-columns: 48px minmax(0,1fr); padding: 20px 16px; gap: 13px; min-height: 0; }
+  .dm-context__art { grid-column: 1 / -1; position: relative; inset: auto; justify-self: end; width: min(80%, 18rem); height: 7rem; margin: 0 -16px -20px 0; }
+  .dm-context__copy { padding-left: 12px; }
+  .dm-context__copy p { font-size: 14px; }
+}
+@media(prefers-reduced-motion: reduce) {
+  .dm-context__art img { transition: none; transform: none; }
+}
+

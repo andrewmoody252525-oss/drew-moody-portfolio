@@ -1,0 +1,127 @@
+.case-progress-nav { display: none; }
+
+@media (width < 768px) {
+  .case-progress-nav {
+    --case-progress-tint: color-mix(in srgb, var(--case-progress-accent) 10%, var(--case-progress-surface));
+    display: block;
+    position: sticky;
+    top: var(--case-progress-header, var(--portfolio-nav-height));
+    z-index: 70;
+    align-self: start;
+    min-width: 0;
+    box-sizing: border-box;
+    color: var(--case-progress-ink);
+    background: var(--case-progress-surface);
+    border-bottom: 1px solid var(--case-progress-border);
+    font-size: .8125rem;
+  }
+  .case-progress-track { height: 3px; background: var(--case-progress-border); }
+  .case-progress-track > span {
+    display: block;
+    height: 100%;
+    background: var(--case-progress-accent);
+    transform: scaleX(var(--case-progress-fraction));
+    transform-origin: left center;
+  }
+  .case-progress-bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: 44px 44px;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 6px var(--case-progress-gutter, 1rem);
+  }
+  .case-progress-current { min-width: 0; display: grid; gap: 2px; }
+  .case-progress-counter {
+    color: var(--case-progress-muted);
+    font-size: .625rem;
+    font-weight: 650;
+    line-height: 1.2;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+  }
+  .case-progress-title {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    color: var(--case-progress-accent);
+    font-size: .875rem;
+    font-weight: 700;
+    line-height: 1.12;
+  }
+  .case-progress-toggle,
+  .case-progress-directions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    min-height: 44px;
+    padding-inline: .75rem;
+    border: 1px solid var(--case-progress-border);
+    border-radius: var(--ds-semantic-radius-control);
+  }
+  .case-progress-toggle {
+    min-width: 7.25rem;
+    background: var(--case-progress-tint);
+    color: var(--case-progress-accent);
+    font-weight: 700;
+  }
+  .case-progress-directions { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .case-progress-directions button:disabled { opacity: .48; }
+  .case-progress-nav :is(button, a):focus-visible {
+    outline: 2px solid var(--case-progress-accent);
+    outline-offset: -2px;
+  }
+  .case-progress-menu {
+    position: absolute;
+    inset: 100% 0 auto;
+    max-height: min(60dvh, calc(100dvh - var(--case-progress-header, var(--portfolio-nav-height)) - var(--case-progress-height, 7rem) - .75rem));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: .5rem var(--case-progress-gutter, 1rem) .75rem;
+    background: var(--case-progress-surface);
+    border-bottom: 1px solid var(--case-progress-border);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  .case-progress-menu[data-open="true"] { visibility: visible; opacity: 1; transform: none; }
+  .case-progress-menu ol { margin: .5rem 0 0; padding: 0; list-style: none; }
+  .case-progress-menu li a {
+    min-height: 44px;
+    display: grid;
+    grid-template-columns: 2ch minmax(0, 1fr);
+    align-items: center;
+    gap: .75rem;
+    padding: .4rem .75rem;
+    border-radius: .5rem;
+  }
+  .case-progress-menu li a span { color: var(--case-progress-muted); font-size: .6875rem; font-variant-numeric: tabular-nums; }
+  .case-progress-menu li a[aria-current="location"] {
+    box-shadow: inset 3px 0 var(--case-progress-accent);
+    color: var(--case-progress-accent);
+    background: var(--case-progress-tint);
+    font-weight: 700;
+  }
+  @media (hover: hover) {
+    .case-progress-nav :is(button:not(:disabled), li a):hover { background: var(--case-progress-tint); }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .case-progress-track > span { transition: transform var(--ds-semantic-motion-page) var(--ds-semantic-motion-reference-out); }
+    .case-progress-nav :is(button, li a) { transition: background-color var(--ds-semantic-motion-micro), transform var(--ds-semantic-motion-press) var(--ds-semantic-motion-quart-out); }
+    .case-progress-nav :is(button:not(:disabled), li a):active { transform: scale(.98); }
+    .case-progress-menu {
+      transition: opacity var(--ds-semantic-motion-micro) var(--ds-semantic-motion-quart-in),
+        transform var(--ds-semantic-motion-micro) var(--ds-semantic-motion-quart-in), visibility 0s var(--ds-semantic-motion-micro);
+    }
+    .case-progress-menu[data-open="true"] {
+      transition: opacity var(--ds-semantic-motion-fast) var(--ds-semantic-motion-quart-out),
+        transform var(--ds-semantic-motion-fast) var(--ds-semantic-motion-quart-out);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .case-progress-menu { transform: none; }
+  }
+}

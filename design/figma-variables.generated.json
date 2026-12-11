@@ -1,0 +1,1468 @@
+{
+  "generatedFrom": "design/tokens.json",
+  "schema": 1,
+  "collection": "Portfolio Design Tokens",
+  "modes": [
+    "Default"
+  ],
+  "variables": [
+    {
+      "name": "primitive/color/burgundy",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#7a0f13"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/burgundy-light",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#d36a70"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/charcoal",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#111111"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/dark-gray-3",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#333333"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/gray",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#a6a6a6"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/mist",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#f3f3f3"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/white",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#ffffff"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/paper",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#fbf9f7"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/plum",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#241a1d"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/stone",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#65575b"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/blush",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#f1e5e6"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/rule",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "color-mix(in srgb, #241a1d 19%, #fbf9f7)"
+        }
+      }
+    },
+    {
+      "name": "primitive/font/display",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "\"Chivo\", \"Montserrat\", sans-serif"
+        }
+      }
+    },
+    {
+      "name": "primitive/layout/measure",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "76rem"
+        }
+      }
+    },
+    {
+      "name": "primitive/layout/gutter",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "clamp(1.25rem, 5.5vw, 5rem)"
+        }
+      }
+    },
+    {
+      "name": "primitive/layout/gap",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "clamp(1.5rem, 5vw, 4rem)"
+        }
+      }
+    },
+    {
+      "name": "primitive/layout/section",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "clamp(4rem, 8vw, 7rem)"
+        }
+      }
+    },
+    {
+      "name": "primitive/size/regular-radius",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": ".75rem"
+        }
+      }
+    },
+    {
+      "name": "primitive/size/large-radius",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "1.5rem"
+        }
+      }
+    },
+    {
+      "name": "primitive/size/header-regular",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "5rem"
+        }
+      }
+    },
+    {
+      "name": "primitive/size/header-compact",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "4rem"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/fast",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "220ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/medium",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "450ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/reveal",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "500ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/page",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "360ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/stagger",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "70ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/size/reveal-distance",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "20px"
+        }
+      }
+    },
+    {
+      "name": "primitive/size/reveal-blur",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "8px"
+        }
+      }
+    },
+    {
+      "name": "primitive/easing/decelerate",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      }
+    },
+    {
+      "name": "primitive/easing/standard",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "cubic-bezier(0.4, 0, 0.2, 1)"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/press",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "100ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/micro",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "140ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/dialog",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "280ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/dialog-exit",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "180ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/artifact",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "640ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/easing/quart-out",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "cubic-bezier(0.25, 1, 0.5, 1)"
+        }
+      }
+    },
+    {
+      "name": "primitive/easing/quart-in",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "cubic-bezier(0.5, 0, 0.75, 0)"
+        }
+      }
+    },
+    {
+      "name": "primitive/easing/reference-out",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "cubic-bezier(0.22, 1, 0.36, 1)"
+        }
+      }
+    },
+    {
+      "name": "primitive/easing/in-out-quart",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "cubic-bezier(0.76, 0, 0.24, 1)"
+        }
+      }
+    },
+    {
+      "name": "primitive/easing/back-out",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-ink",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#1f1f1f"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-muted",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#525b69"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-white",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#ffffff"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-paper",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#f9fafb"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-cream",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#fff6eb"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-cool",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#dbdfe5"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-green-surface",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#d0e6d1"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-green",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#28722d"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-annotation",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#72ff78"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-orange",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#a94604"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-line",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#e65c00"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-gold",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#f89c00"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-blue",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#3da4f2"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-error",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#a52929"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-focus",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#703202"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-stroke",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#d4d6d9"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-shadow-light",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "#00000033"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-shadow-medium",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "#00000044"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-shadow-heavy",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "#00000088"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-hero-gold",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#fdca79"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-hero-light",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#e0a258"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-hero-orange",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#bf742e"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-hero-brown",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#9c531e"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-hero-text-shadow",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#492300"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-connector",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#b57a51"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-annotation-hover",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "#72ff781c"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-dialog-backdrop",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "#17130fe0"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/work-reveal",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "700ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/work-reflow",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "350ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/duration/work-stagger",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "value": "80ms"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-process-surface",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#f7f8fa"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-editorial-page",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#f9f9fa"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-editorial-muted",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#696969"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-editorial-border",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#e5e5e5"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-editorial-warm",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#fdefe2"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-editorial-accent",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#b94b00"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-brand-support",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#ff8a00"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-brand-gold",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#fdc830"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/job-pipeline-placeholder",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#7c3aed"
+        }
+      }
+    },
+    {
+      "name": "semantic/accent",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/burgundy"
+        }
+      }
+    },
+    {
+      "name": "semantic/accent-on-dark",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/burgundy-light"
+        }
+      }
+    },
+    {
+      "name": "semantic/home-headline",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/dark-gray-3"
+        }
+      }
+    },
+    {
+      "name": "semantic/ink",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/charcoal"
+        }
+      }
+    },
+    {
+      "name": "semantic/text-subtle",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/gray"
+        }
+      }
+    },
+    {
+      "name": "semantic/surface-inset",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/mist"
+        }
+      }
+    },
+    {
+      "name": "semantic/surface-default",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/white"
+        }
+      }
+    },
+    {
+      "name": "semantic/surface-editorial",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/paper"
+        }
+      }
+    },
+    {
+      "name": "semantic/text-editorial",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/plum"
+        }
+      }
+    },
+    {
+      "name": "semantic/text-muted",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/stone"
+        }
+      }
+    },
+    {
+      "name": "semantic/surface-accent-soft",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/blush"
+        }
+      }
+    },
+    {
+      "name": "semantic/border-editorial",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/rule"
+        }
+      }
+    },
+    {
+      "name": "semantic/font-display",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/font/display"
+        }
+      }
+    },
+    {
+      "name": "semantic/layout-measure",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/layout/measure"
+        }
+      }
+    },
+    {
+      "name": "semantic/layout-gutter",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/layout/gutter"
+        }
+      }
+    },
+    {
+      "name": "semantic/layout-gap",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/layout/gap"
+        }
+      }
+    },
+    {
+      "name": "semantic/layout-section",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/layout/section"
+        }
+      }
+    },
+    {
+      "name": "semantic/radius-control",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/size/regular-radius"
+        }
+      }
+    },
+    {
+      "name": "semantic/radius-panel",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/size/large-radius"
+        }
+      }
+    },
+    {
+      "name": "semantic/header-regular",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/size/header-regular"
+        }
+      }
+    },
+    {
+      "name": "semantic/header-compact",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/size/header-compact"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-fast",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/fast"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-medium",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/medium"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-reveal",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/reveal"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-page",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/page"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-stagger",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/stagger"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-distance",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/size/reveal-distance"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-blur",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/size/reveal-blur"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-ease",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/easing/decelerate"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-ease-standard",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/easing/standard"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-press",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/press"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-micro",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/micro"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-dialog",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/dialog"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-dialog-exit",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/dialog-exit"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-artifact",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/artifact"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-quart-out",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/easing/quart-out"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-quart-in",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/easing/quart-in"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-reference-out",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/easing/reference-out"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-in-out-quart",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/easing/in-out-quart"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-back-out",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/easing/back-out"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-ink",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-ink"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-muted",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-muted"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-white",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-white"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-paper",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-paper"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-cream",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-cream"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-cool",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-cool"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-green-surface",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-green-surface"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-green",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-green"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-annotation",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-annotation"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-orange",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-orange"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-line",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-line"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-gold",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-gold"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-blue",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-blue"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-error",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-error"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-focus",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-focus"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-stroke",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-stroke"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-shadow-light",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-shadow-light"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-shadow-medium",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-shadow-medium"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-shadow-heavy",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-shadow-heavy"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-hero-gold",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-hero-gold"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-hero-light",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-hero-light"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-hero-orange",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-hero-orange"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-hero-brown",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-hero-brown"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-hero-text-shadow",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-hero-text-shadow"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-connector",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-connector"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-annotation-hover",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-annotation-hover"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-dialog-backdrop",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-dialog-backdrop"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-work-reveal",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/work-reveal"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-work-reflow",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/work-reflow"
+        }
+      }
+    },
+    {
+      "name": "semantic/motion-work-stagger",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "primitive/duration/work-stagger"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-process-surface",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-process-surface"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-editorial-page",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-editorial-page"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-editorial-muted",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-editorial-muted"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-editorial-border",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-editorial-border"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-editorial-warm",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-editorial-warm"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-editorial-accent",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-editorial-accent"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-brand-support",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-brand-support"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-brand-gold",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-brand-gold"
+        }
+      }
+    },
+    {
+      "name": "semantic/job-pipeline-placeholder",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/job-pipeline-placeholder"
+        }
+      }
+    },
+    {
+      "name": "component/nav/height",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "semantic/header-regular"
+        }
+      }
+    },
+    {
+      "name": "component/nav/height-compact",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "semantic/header-compact"
+        }
+      }
+    },
+    {
+      "name": "component/home/panel-radius",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "semantic/radius-panel"
+        }
+      }
+    },
+    {
+      "name": "component/home/action-radius",
+      "type": "STRING",
+      "values": {
+        "Default": {
+          "alias": "semantic/radius-control"
+        }
+      }
+    }
+  ]
+}
