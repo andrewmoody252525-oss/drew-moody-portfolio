@@ -1,0 +1,10 @@
+{
+  "description": "The app’s purpose and audience can’t be determined without the prompt file’s contents.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
