@@ -7,7 +7,7 @@ export default function SectionProgressNavigation<Id extends string>({ items, ac
   items: readonly SectionItem<Id>[];
   active: Id;
   onSelect: (id: Id) => void;
-  children?: ReactNode;
+  children?: ReactNode | ((close: () => void) => ReactNode);
 }) {
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLElement>(null);
@@ -71,7 +71,10 @@ export default function SectionProgressNavigation<Id extends string>({ items, ac
       </div>
     </div>
     <div className="case-progress-menu" id={menuId} data-open={open} inert={!open} aria-hidden={!open}>
-      {children}
+      {typeof children === "function" ? children(() => {
+        setOpen(false);
+        toggle.current?.focus({ preventScroll: true });
+      }) : children}
       <ol aria-label="Contents">
         {items.map((item, position) => <li key={item.id}>
           <a href={`#${item.id}`} aria-current={item.id === current.id ? "location" : undefined} onClick={event => {

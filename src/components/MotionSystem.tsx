@@ -280,7 +280,7 @@ export function usePortfolioScroll(path: string) {
     };
 
     const blocked = (event: Event) => motion.matches || event.defaultPrevented ||
-      !!document.querySelector("dialog:modal, html:has(.lightbox)");
+      !!document.querySelector("dialog:modal, .lightbox, .portfolio-opening");
 
     const glide = (time: number) => {
       const elapsed = lastFrame ? Math.min(time - lastFrame, 48) : 16;

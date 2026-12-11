@@ -4,7 +4,6 @@ import { sectionTitle, visibleSections, type CaseStudyMode, type SectionId } fro
 
 const readHash = () => location.hash.slice(1);
 
-const sectionOrder = visibleSections("full");
 const headerBottom = () => (document.querySelector(".portfolio-nav")?.getBoundingClientRect().bottom ?? 0)
   + (document.querySelector<HTMLElement>(".jp-layout-shell > .case-progress-nav")?.offsetHeight ?? 0);
 
@@ -29,7 +28,8 @@ export function useReadingMode(initialMode: CaseStudyMode) {
   const [active, setActive] = useState<SectionId>(() =>
     visibleSections(mode).find(id => id === readHash()) ?? "overview");
   const [hasSwitched, setHasSwitched] = useState(false);
-  const restore = useRef<{ id: SectionId; top?: number } | null>(null);
+  const savedPositions = useRef<Partial<Record<CaseStudyMode, { top: number; section: SectionId }>>>({});
+  const restore = useRef<{ top: number } | { id: SectionId } | null>(null);
 
   useLayoutEffect(() => {
     const target = visibleSections(mode).find(id => id === readHash());
@@ -40,10 +40,8 @@ export function useReadingMode(initialMode: CaseStudyMode) {
     const anchor = restore.current;
     restore.current = null;
     if (!anchor) return;
-    const section = document.getElementById(anchor.id);
-    if (!section) return;
-    if (anchor.top === undefined) section.scrollIntoView({ block: "start", behavior: "instant" });
-    else window.scrollBy({ top: section.getBoundingClientRect().top - anchor.top, behavior: "instant" });
+    if ("top" in anchor) window.scrollTo({ top: anchor.top, behavior: "instant" });
+    else document.getElementById(anchor.id)?.scrollIntoView({ block: "start", behavior: "instant" });
   }, [mode]);
 
   useEffect(() => {
@@ -92,20 +90,24 @@ export function useReadingMode(initialMode: CaseStudyMode) {
   }, [mode, initialMode]);
 
   function selectMode(next: CaseStudyMode) {
-    if (next === mode) return;
-    const current = active === "early-feedback" && next === "full" ? "impact" : active;
-    const retained = visibleSections(next);
-    const id = retained.includes(current) ? current :
-      [...sectionOrder.slice(0, sectionOrder.indexOf(current))].reverse().find(candidate => retained.includes(candidate)) ?? "overview";
-    const top = document.getElementById(id)?.getBoundingClientRect().top;
-    const activationLine = headerBottom() + (innerHeight - headerBottom()) * .23;
-    restore.current = { id, top: id === current && top !== undefined && top <= activationLine ? top : undefined };
     const url = new URL(location.href);
+    if (next === mode) {
+      if (next === "tldr") {
+        url.hash = "";
+        history.replaceState(history.state, "", url);
+        setActive("overview");
+        window.scrollTo({ top: 0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+      }
+      return;
+    }
+    savedPositions.current[mode] = { top: window.scrollY, section: readingSection(visibleSections(mode)) };
+    const destination = savedPositions.current[next] ?? { top: 0, section: "overview" as const };
+    restore.current = { top: destination.top };
     if (next === "tldr") url.searchParams.set("mode", "tldr");
     else url.searchParams.delete("mode");
-    url.hash = id;
+    url.hash = destination.top > 0 ? destination.section : "";
     history.replaceState(history.state, "", url);
-    setActive(id);
+    setActive(destination.section);
     setHasSwitched(true);
     setMode(next);
   }
@@ -163,9 +165,12 @@ export function CaseStudyNavigation({ mode, active, selectMode, setActive }: Ret
     target.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
   }
 
-  const modes = <div className="jp-modes" data-mode={mode} role="group" aria-label="Reading mode">
+  const modes = (close?: () => void) => <div className="jp-modes" data-mode={mode} role="group" aria-label="Reading mode">
     <button type="button" aria-pressed={mode === "full"} onClick={() => selectMode("full")}>Full Story</button>
-    <button type="button" aria-pressed={mode === "tldr"} onClick={() => selectMode("tldr")}>Quick Read</button>
+    <button type="button" aria-pressed={mode === "tldr"} onClick={() => {
+      if (mode === "tldr") close?.();
+      selectMode("tldr");
+    }}>Quick Read</button>
   </div>;
   const back = <a className="jp-back" href="/work"><span aria-hidden="true">←</span> Back to work</a>;
   const copy = <div className="jp-copy-tools">
@@ -175,12 +180,12 @@ export function CaseStudyNavigation({ mode, active, selectMode, setActive }: Ret
 
   return <>
     <aside className="jp-sidebar" aria-label="Case study controls">
-      <div className="jp-sidebar-tools">{back}{modes}</div>
+      <div className="jp-sidebar-tools">{back}{modes()}</div>
       <nav className="jp-sidebar-desktop" aria-label="Case study sections"><ul ref={desktopIndex}>{sectionLinks()}</ul></nav>
       {copy}
     </aside>
     <SectionProgressNavigation items={items} active={active} onSelect={jumpToSection}>
-      <div className="jp-mobile-progress-tools">{modes}{back}{copy}</div>
+      {close => <div className="jp-mobile-progress-tools">{modes(close)}{back}{copy}</div>}
     </SectionProgressNavigation>
   </>;
 }

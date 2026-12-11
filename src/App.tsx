@@ -1,9 +1,10 @@
 import JobPipelineCase from "./job-pipeline/JobPipelineCase";
-import { FormEvent, useEffect, useLayoutEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
+import { FormEvent, useCallback, useEffect, useLayoutEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
 import { flushSync } from "react-dom";
 import "./contact-footer.css";
 import ContactContext from "./ContactContext";
 import EmailCopyToast from "./components/EmailCopyToast";
+import PortfolioOpening, { shouldPlayPortfolioOpening } from "./components/PortfolioOpening";
 import {
   MotionImage,
   usePortfolioScroll,
@@ -913,6 +914,7 @@ function isPlainClick(event: MouseEvent | ReactMouseEvent) {
 }
 
 function App() {
+  const [showOpening, setShowOpening] = useState(shouldPlayPortfolioOpening);
   const [route, setRoute] = useState(() => ({
     path: normalize(location.pathname),
     hash: location.hash,
@@ -920,6 +922,20 @@ function App() {
     restoreY: null as number | null,
   }));
   const pageRef = useRef<HTMLDivElement>(null);
+  const restoreOpeningFocus = useRef(false);
+  const finishOpening = useCallback((restoreFocus: boolean) => {
+    restoreOpeningFocus.current = restoreFocus;
+    setShowOpening(false);
+  }, []);
+  useLayoutEffect(() => {
+    if (showOpening || !restoreOpeningFocus.current) return;
+    restoreOpeningFocus.current = false;
+    const heading = pageRef.current?.querySelector("h1");
+    if (heading) {
+      heading.tabIndex = -1;
+      heading.focus({ preventScroll: true });
+    }
+  }, [showOpening]);
   const routeTransition = useRef<ViewTransition | null>(null);
   const navigationRevision = useRef(0);
   const routeKey = `${route.path}:${route.key}`;
@@ -1012,14 +1028,17 @@ function App() {
     page = <ProjectRoute />;
   }
   return <>
-    <Nav key={route.path} path={route.path} navigate={(event) => {
-      if (!isPlainClick(event)) return;
-      event.preventDefault();
-      navigate(new URL(event.currentTarget.href));
-    }} />
-    {/* Keep the shared route transition here. Scroll behavior is defined in index.css. */}
-    <div ref={pageRef} key={`page:${routeKey}`} className="motion-page-content" data-route-path={route.path}
-      data-fade-fallback={route.key > 0 && !document.startViewTransition ? "" : undefined}>{page}</div>
+    {showOpening && <PortfolioOpening onFinish={finishOpening} />}
+    <div inert={showOpening}>
+      <Nav key={route.path} path={route.path} navigate={(event) => {
+        if (!isPlainClick(event)) return;
+        event.preventDefault();
+        navigate(new URL(event.currentTarget.href));
+      }} />
+      {/* Keep the shared route transition here. Scroll behavior is defined in index.css. */}
+      <div ref={pageRef} key={`page:${routeKey}`} className="motion-page-content" data-route-path={route.path}
+        data-fade-fallback={route.key > 0 && !document.startViewTransition ? "" : undefined}>{page}</div>
+    </div>
     <EmailCopyToast address={emailAddress} />
   </>;
 }

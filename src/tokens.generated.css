@@ -2,6 +2,8 @@
 :root {
   --ds-primitive-color-burgundy: #7a0f13;
   --ds-primitive-color-burgundy-light: #d36a70;
+  --ds-primitive-color-opening-maroon: #6b1f2e;
+  --ds-primitive-color-opening-black: #0d0d0d;
   --ds-primitive-color-charcoal: #111111;
   --ds-primitive-color-dark-gray-3: #333333;
   --ds-primitive-color-gray: #a6a6a6;
@@ -81,6 +83,8 @@
   --ds-primitive-color-job-pipeline-placeholder: #7c3aed;
   --ds-semantic-accent: var(--ds-primitive-color-burgundy);
   --ds-semantic-accent-on-dark: var(--ds-primitive-color-burgundy-light);
+  --ds-semantic-opening-divider: var(--ds-primitive-color-opening-maroon);
+  --ds-semantic-opening-surface: var(--ds-primitive-color-opening-black);
   --ds-semantic-home-headline: var(--ds-primitive-color-dark-gray-3);
   --ds-semantic-ink: var(--ds-primitive-color-charcoal);
   --ds-semantic-text-subtle: var(--ds-primitive-color-gray);

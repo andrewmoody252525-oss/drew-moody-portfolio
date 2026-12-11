@@ -25,6 +25,24 @@
       }
     },
     {
+      "name": "primitive/color/opening-maroon",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#6b1f2e"
+        }
+      }
+    },
+    {
+      "name": "primitive/color/opening-black",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "value": "#0d0d0d"
+        }
+      }
+    },
+    {
       "name": "primitive/color/charcoal",
       "type": "COLOR",
       "values": {
@@ -732,6 +750,24 @@
       "values": {
         "Default": {
           "alias": "primitive/color/burgundy-light"
+        }
+      }
+    },
+    {
+      "name": "semantic/opening-divider",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/opening-maroon"
+        }
+      }
+    },
+    {
+      "name": "semantic/opening-surface",
+      "type": "COLOR",
+      "values": {
+        "Default": {
+          "alias": "primitive/color/opening-black"
         }
       }
     },

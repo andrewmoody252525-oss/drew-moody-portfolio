@@ -109,6 +109,7 @@
 .home-intro-copy > h1[id] { animation-delay: var(--ds-semantic-motion-stagger); }
 .home-intro-copy > .home-summary { animation-delay: calc(2 * var(--ds-semantic-motion-stagger)); }
 .home-intro-copy > .home-action { animation-delay: calc(3 * var(--ds-semantic-motion-stagger)); }
+.portfolio-opening ~ [inert] :is(.home-intro-copy > *, .home-portrait-frame, .home-portrait figcaption) { animation-play-state: paused; }
 @keyframes home-copy-enter { from { opacity: .72; transform: translateY(.625rem); } }
 .home-portrait-frame {
   animation: home-portrait-enter var(--ds-semantic-motion-artifact) var(--ds-semantic-motion-reference-out);
