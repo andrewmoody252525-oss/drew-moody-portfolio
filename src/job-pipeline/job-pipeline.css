@@ -201,6 +201,7 @@
 .jp-iteration-one { background: var(--jp-cream); }
 .jp-iteration-two { background: var(--jp-cool); }
 .jp-friction { color: var(--jp-error); }
+.jp-observed-outcome { color: var(--ds-semantic-job-pipeline-green); }
 .jp-solution, .jp-case .jp-results h2 { color: var(--jp-green); }
 .jp-results { background: var(--jp-green-surface); border-top: 2px solid var(--jp-white); padding-block: clamp(20px, 3vw, 46px) clamp(30px, 5vw, 72px); }
 .jp-results-copy { max-width: 982px; margin: .6em auto 0; }

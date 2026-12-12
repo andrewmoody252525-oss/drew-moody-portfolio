@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { comparisonImages, designProcess, edges, images, imagePath, iterations, mobileImages, nodes, overview, type CaseStudyMode, type ImageId } from "./content";
-import { CaseStudyContent, EditorialCopy } from "./CaseStudyContent";
+import { AnnotatedIteration, CaseStudyContent, EditorialCopy, RedesignDecisions } from "./CaseStudyContent";
 import { CaseStudyNavigation, useReadingMode } from "./CaseStudyNavigation";
 import "./job-pipeline.css";
 import "./editorial-layout.css";
@@ -213,12 +213,13 @@ function DesignIteration({ iteration, regions, open }: {
             onClick={() => setActive(current => current === index ? undefined : index)} />
         ))}
       </div>
+      {id === "iteration-two" && <RedesignDecisions detailed />}
       <div className="jp-design-copy" data-motion="fade" data-motion-key={id + "-copy"}>
         <p><strong>Objective</strong> · {iteration.objective}</p>
         {"friction" in iteration && <p><strong className="jp-friction">Friction</strong> · <EditorialCopy value={iteration.friction} /></p>}
         <p><strong>Design decision</strong> · {iteration.decision}</p>
         {"patterns" in iteration && <p><strong>Design pattern</strong> · <EditorialCopy value={iteration.patterns} /></p>}
-        {"outcome" in iteration && <p><strong>Observed outcome</strong> · <EditorialCopy value={iteration.outcome} /></p>}
+        {"outcome" in iteration && <p><strong className="jp-observed-outcome">Observed outcome</strong> · <EditorialCopy value={iteration.outcome} /></p>}
       </div>
       <div className="jp-design-controls">
         <button type="button" className="jp-control" aria-pressed={show} onClick={() => { setShow(!show); setActive(undefined); }}>
@@ -261,12 +262,15 @@ export default function JobPipelineCase({ relatedProjects, footer, mode: initial
         <h3 id="jp-comparison-title" className="jp-artifact-heading" data-motion>Submission page progression</h3>
         <p className="jp-progression-copy">{designProcess.progression}</p>
         <div className="jp-divider" aria-hidden="true" />
-        <div className="jp-comparison-grid" data-motion-group>
-          {comparisonImages.map((id, index) => <figure key={id} data-motion-key={id}><figcaption>{images[id][0]}</figcaption>
-            <button className="jp-media" type="button" aria-label={`Enlarge mobile ${images[id][0]}`} onClick={() => open({ items: comparisonImages, index })}>
+        <div className="jp-comparison-grid jp-progression-grid" data-motion-group>
+          {comparisonImages.map((id, index) => {
+            const media = <button className="jp-media" type="button" aria-label={`Enlarge mobile ${images[id][0]}`} onClick={() => open({ items: comparisonImages, index })}>
               <CaseImage id={id} />
-            </button>
-          </figure>)}
+            </button>;
+            return index === 0
+              ? <figure key={id} className="jp-progression-wireframe"><figcaption>{images[id][0]}</figcaption>{media}</figure>
+              : <AnnotatedIteration key={id} index={index - 1}>{media}</AnnotatedIteration>;
+          })}
         </div>
         <button type="button" className="jp-control" onClick={() => open({ items: comparisonImages, index: 0, compare: true })}>Compare side by side</button>
       </section>}

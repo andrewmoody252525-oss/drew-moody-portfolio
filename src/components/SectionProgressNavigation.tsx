@@ -3,11 +3,12 @@ import "./section-progress-navigation.css";
 
 type SectionItem<Id extends string> = { id: Id; title: string };
 
-export default function SectionProgressNavigation<Id extends string>({ items, active, onSelect, children }: {
+export default function SectionProgressNavigation<Id extends string>({ items, active, onSelect, controls, children }: {
   items: readonly SectionItem<Id>[];
   active: Id;
   onSelect: (id: Id) => void;
-  children?: ReactNode | ((close: () => void) => ReactNode);
+  controls?: (close: () => void) => ReactNode;
+  children?: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLElement>(null);
@@ -69,12 +70,10 @@ export default function SectionProgressNavigation<Id extends string>({ items, ac
         <button type="button" disabled={!previous} onMouseDown={event => event.preventDefault()} onClick={() => previous && jump(previous.id)}><span aria-hidden="true">←</span> Previous</button>
         <button type="button" disabled={!next} onMouseDown={event => event.preventDefault()} onClick={() => next && jump(next.id)}>Next <span aria-hidden="true">→</span></button>
       </div>
+      {controls && <div className="case-progress-controls">{controls(() => setOpen(false))}</div>}
     </div>
     <div className="case-progress-menu" id={menuId} data-open={open} inert={!open} aria-hidden={!open}>
-      {typeof children === "function" ? children(() => {
-        setOpen(false);
-        toggle.current?.focus({ preventScroll: true });
-      }) : children}
+      {children}
       <ol aria-label="Contents">
         {items.map((item, position) => <li key={item.id}>
           <a href={`#${item.id}`} aria-current={item.id === current.id ? "location" : undefined} onClick={event => {

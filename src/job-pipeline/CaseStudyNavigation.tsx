@@ -166,9 +166,12 @@ export function CaseStudyNavigation({ mode, active, selectMode, setActive }: Ret
   }
 
   const modes = (close?: () => void) => <div className="jp-modes" data-mode={mode} role="group" aria-label="Reading mode">
-    <button type="button" aria-pressed={mode === "full"} onClick={() => selectMode("full")}>Full Story</button>
+    <button type="button" aria-pressed={mode === "full"} onClick={() => {
+      close?.();
+      selectMode("full");
+    }}>Full Story</button>
     <button type="button" aria-pressed={mode === "tldr"} onClick={() => {
-      if (mode === "tldr") close?.();
+      close?.();
       selectMode("tldr");
     }}>Quick Read</button>
   </div>;
@@ -183,8 +186,8 @@ export function CaseStudyNavigation({ mode, active, selectMode, setActive }: Ret
       <div className="jp-sidebar-tools">{back}{modes()}</div>
       <nav className="jp-sidebar-desktop" aria-label="Case study sections"><ul ref={desktopIndex}>{sectionLinks()}</ul></nav>
     </aside>
-    <SectionProgressNavigation items={items} active={active} onSelect={jumpToSection}>
-      {close => <div className="jp-mobile-progress-tools">{modes(close)}{back}{copy}</div>}
+    <SectionProgressNavigation items={items} active={active} onSelect={jumpToSection} controls={modes}>
+      <div className="jp-mobile-progress-tools">{back}{copy}</div>
     </SectionProgressNavigation>
   </>;
 }

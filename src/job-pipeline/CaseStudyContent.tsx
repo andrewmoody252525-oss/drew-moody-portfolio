@@ -59,6 +59,43 @@ function MediaPlaceholder({ value }: { value: { placeholder: string } }) {
   return <p><EditorialCopy value={value} /></p>;
 }
 
+export function AnnotatedIteration({ index, children }: { index: number; children: ReactNode }) {
+  return <figure className="jp-annotated-iteration">
+    <div className="jp-comparison-summary">
+      <strong>{index === 0 ? "Before" : "After"}</strong>
+      <span>{index === 0 ? "Input methods had equal emphasis" : "A primary input leads the flow"}</span>
+    </div>
+    {children}
+    <figcaption>
+      <strong>Iteration {index + 1}</strong>
+      {index === 0
+        ? <span className="jp-comparison-critique">The AI-generated layout gave every option the same visual weight, leaving users without a clear first step.</span>
+        : <span className="jp-comparison-decision">I decided to lead with a familiar AI input and show what it could extract, so users knew where to start.</span>}
+    </figcaption>
+  </figure>;
+}
+
+export function RedesignDecisions({ detailed = false }: { detailed?: boolean }) {
+  return <div className="jp-redesign-decisions">
+    <h3>What I changed</h3>
+    <ol role="list">
+      <li>
+        <span className="jp-finding-number" aria-hidden="true">{1}</span>
+        <div><strong>Put AI capture first</strong><p>I moved a familiar AI input to the top and showed what it could pull from a job listing.{detailed && " The larger field gives users a clear place to begin, while the grid below keeps other capture methods available without competing for attention."}</p></div>
+      </li>
+      <li>
+        <span className="jp-finding-number" aria-hidden="true">{2}</span>
+        <div><strong>Made cards respond to hover</strong><p>Idle cards stay grayscale. On hover, a card regains color, grows slightly, and gains a shadow.{detailed && " I used those cues together to make the active card stand out and signal that the cards are interactive."}</p></div>
+      </li>
+      <li>
+        <span className="jp-finding-number" aria-hidden="true">{3}</span>
+        <div><strong>Gave new users a clear first step</strong><p>I added hero copy that explains what the app does and invites users to paste their first listing.{detailed && " The line about opening up one more option gives that small step a purpose. The supporting copy tells users what they can do right away."}</p></div>
+      </li>
+    </ol>
+    <p className="jp-redesign-research"><strong>67% of active job seekers</strong> surveyed paused their search for at least a week because they felt overwhelmed.<br /><a href="https://www.indeed.com/news/releases/state-of-the-job-seeker-survey?co=US">Indeed / YouGov survey, 2026</a></p>
+  </div>;
+}
+
 export function CaseStudyContent({ mode, hasSwitched, mobileShowcase, desktopShowcase, workflow, designIterations, relatedProjects }: {
   mode: CaseStudyMode;
   hasSwitched: boolean;
@@ -70,7 +107,7 @@ export function CaseStudyContent({ mode, hasSwitched, mobileShowcase, desktopSho
 }) {
   const content: Record<SectionId, ReactNode> = {
     overview: (
-      <section id="overview" tabIndex={-1} aria-labelledby="jp-title">
+      <section id="overview" data-reading-mode={mode} tabIndex={-1} aria-labelledby="jp-title">
         <header className="jp-hero" data-motion-group="blur">
           <img src={overview.logo} alt="" width="161" height="161" />
           <div><h1 id="jp-title">{overview.title}</h1>
@@ -87,16 +124,16 @@ export function CaseStudyContent({ mode, hasSwitched, mobileShowcase, desktopSho
     ),
     challenge: <CaseSection id="challenge" mode={mode}>
       {mode === "tldr" ? <>
-        <p>Users arrived expecting a regular tracker and missed the AI-assisted capture feature. I moved the primary capture field above the other input methods and made the extraction guidance visible where users start.</p>
+        <p>Users expected a standard job tracker and missed the AI-assisted capture feature. I redesigned the screen around one clear starting point: paste a job listing.</p>
         <div className="jp-comparison-grid jp-tldr-comparison">
           {(["comparison-one", "comparison-two"] as const).map((id, index) => {
             const [, alt, width, height] = images[id];
-            return <figure key={id}>
-              <figcaption>{index === 0 ? "Before · Input methods had equal emphasis" : "After · A primary input leads the flow"}</figcaption>
+            return <AnnotatedIteration key={id} index={index}>
               <img src={imagePath(id)} alt={alt} width={width} height={height} loading="lazy" />
-            </figure>;
+            </AnnotatedIteration>;
           })}
         </div>
+        <RedesignDecisions />
       </> : <>
       <h3>The Problem</h3>
       <p>{challenge.problem}</p>
