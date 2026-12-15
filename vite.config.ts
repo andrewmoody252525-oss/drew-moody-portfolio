@@ -58,6 +58,7 @@ type FigmaSiteConfiguration = {
   language?: string
   robots?: {
     index?: boolean
+    crawl?: boolean
   }
   icons?: {
     icon?: string
@@ -103,7 +104,9 @@ function figmaSiteConfiguration(config: FigmaSiteConfiguration): Plugin {
   const headEnd = config.customScripts?.headEnd ?? ''
   const bodyStart = config.customScripts?.bodyStart ?? ''
   const bodyEnd = config.customScripts?.bodyEnd ?? ''
-  const robotsTxt = config.robots?.index === false ? 'User-agent: *\nDisallow: /\n' : ''
+  const robotsTxt = config.robots?.index === false
+    ? `User-agent: *\n${config.robots.crawl ? 'Allow' : 'Disallow'}: /\n`
+    : ''
 
   return {
     name: 'figma-site-configuration',

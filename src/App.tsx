@@ -189,7 +189,7 @@ function Hero() {
         </div>
         <figure className="home-portrait">
           <div className="home-portrait-frame">
-            <img src="/images/drew-headshot.png" alt="Drew Moody" width="487" height="574" fetchPriority="high" />
+            <img src="/images/drew-home-portrait.png" alt="Drew Moody" width="1086" height="1448" fetchPriority="high" />
           </div>
           <figcaption><span className="home-location-pin" aria-hidden="true" />Raleigh, North Carolina</figcaption>
         </figure>
@@ -613,13 +613,13 @@ function ContactFooter({ compact = false }: { compact?: boolean } = {}) {
   return <footer className={`contact-footer${compact ? " contact-footer-compact" : ""}`} id="contact-options" aria-labelledby="contact-footer-title" tabIndex={-1}>
     <div className="contact-footer-layout">
       <div className="contact-footer-profile" data-motion="fade">
-        <div className="contact-footer-portrait">
-          <span aria-hidden="true" />
-          <img src="/images/linkedin-headshot.webp" alt="Drew Moody" width="156" height="156" loading="lazy" />
-        </div>
         <p className="contact-footer-name">Drew Moody</p>
         <h2 id="contact-footer-title">Let’s <em>connect.</em></h2>
-        <p>I’m always open to discussing design, collaboration, or new opportunities.</p>
+        <p className="contact-footer-description">I’m always open to discussing design, collaboration, or new opportunities.</p>
+        <div className="contact-footer-portrait">
+          <span aria-hidden="true" />
+          <img src="/images/drew-linkedin-portrait.png" alt="Drew Moody" width="156" height="156" loading="lazy" />
+        </div>
       </div>
       <div className="contact-footer-actions" data-motion-group>
         <div><a className="contact-footer-option contact-footer-email" href={emailHref}>

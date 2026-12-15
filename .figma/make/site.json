@@ -1,6 +1,11 @@
 {
-  "description": "The app’s purpose and audience can’t be determined without the prompt file’s contents.",
+  "title": "Drew Moody | UX & Product Design Portfolio",
+  "description": "Selected work by Drew Moody in product design, UX research, and web design.",
+  "openGraph": {
+    "image": "https://drew-moody.com/images/portfolio-preview.png"
+  },
   "robots": {
+    "crawl": true,
     "index": false
   },
   "accessibility": {
